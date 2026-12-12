@@ -22,7 +22,7 @@ These projects are developed with substantial AI assistance as part of my practi
   <img src="./assets/divider.svg" width="100%" alt="">
 </h3>
 
-#### 01. [ReqGuard Quality Platform](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/tree/111497c9016b19c9ad2c06a342c6221fce3a20dc)
+#### 01. [ReqGuard Quality Platform](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/tree/db6a2ea689de655cee5ede4468e8834c9161e7cd)
 
 *System Integration Testing & AI Quality*
 

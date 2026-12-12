@@ -35,7 +35,7 @@ These projects are developed with substantial AI assistance as part of my practi
 
 **Evidence:** [Traceability Matrix](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/blob/111497c9016b19c9ad2c06a342c6221fce3a20dc/docs/portfolio/TRACEABILITY_MATRIX.md) · [Evidence Index](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/blob/111497c9016b19c9ad2c06a342c6221fce3a20dc/docs/portfolio/EVIDENCE_INDEX.md) · [Historical E2E CI Run](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/actions/runs/45023788582)
 
-#### 02. [Quality Engineering Lab](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/tree/a284a851e3693129d5ed703c1fb83a40dfacae32)
+#### 02. [Quality Engineering Lab](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/tree/20c81dc4ea95104de74d7c8cd8c7d8232d8656c0)
 
 *Non-functional Testing & Quality Gates*
 

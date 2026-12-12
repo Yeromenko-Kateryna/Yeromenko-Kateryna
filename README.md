@@ -48,7 +48,7 @@ These projects are developed with substantial AI assistance as part of my practi
 
 **Evidence:** [Accessibility Tests](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/blob/b6d98fec81a84c8e4cf88824c3d957e8cc072ecf/accessibility/tests/accessibility.spec.ts) · [Historical CI Run](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45071153324)
 
-#### 03. [REST API Playwright Testing](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/tree/2c457ac855f9fa6d0a15195b71b345223d7c53e8)
+#### 03. [REST API Playwright Testing](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/tree/057fe69ce2256e4cfb99c9f865b52f5c86d0c79b)
 
 *API Test Automation & Reliability*
 

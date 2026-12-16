@@ -69,7 +69,7 @@ I focus on structured test design, maintainable automation, risk-based testing a
 
 **Explore the engineering behind each project:** test implementations, quality gates, traceability documentation and revision-specific verification results.
 
-Note: These projects are designed as code-and-evidence walkthroughs rather than live deployments. Full execution scope, CI access details and known limitations are documented in each repository.
+*Note: These projects are presented as code-and-evidence walkthroughs rather than live demonstrations. Full execution scope, CI access details and known limitations are documented in each repository.*
 
 <h3>
   Technical Toolkit

@@ -4,8 +4,6 @@
        alt="Kateryna Yeromenko — Junior QA Engineer | Test Automation">
 </p>
 
-# Kateryna Yeromenko — Junior QA Automation Engineer
-
 ## About Me
 
 I'm Kateryna, a Computer Science graduate based in Germany, building a career in QA automation.

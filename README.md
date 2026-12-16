@@ -67,11 +67,9 @@ I focus on structured test design, maintainable automation, risk-based testing a
 
 **Evidence:** [Test Cases](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/blob/2c457ac855f9fa6d0a15195b71b345223d7c53e8/docs/test-cases.md) · [Lifecycle Test Source](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/blob/2c457ac855f9fa6d0a15195b71b345223d7c53e8/tests/users-lifecycle.spec.ts)
 
-*Historical CI evidence availability varies; detailed verification records and access limitations are documented in the respective repositories.*
-
 **Explore the engineering behind each project:** test implementations, quality gates, traceability documentation and revision-specific verification results.
 
-The projects are presented as code-and-evidence walkthroughs rather than live demonstrations. Detailed execution scope, verification results and known limitations are documented in the individual repositories.
+Note: These projects are designed as code-and-evidence walkthroughs rather than live deployments. Full execution scope, CI access details and known limitations are documented in each repository.
 
 <h3>
   Technical Toolkit

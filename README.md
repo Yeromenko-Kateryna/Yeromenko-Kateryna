@@ -4,7 +4,11 @@
        alt="Kateryna Yeromenko — Junior QA Engineer | Test Automation">
 </p>
 
-## About Me
+<h3>
+  About Me
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+</h3>
 
 I'm Kateryna, a Computer Science graduate based in Germany, building a career in QA automation.
 
@@ -12,9 +16,13 @@ My personal learning portfolio focuses on UI and API automation, system integrat
 
 These projects are developed with substantial AI assistance as part of my practical learning, with an emphasis on documented testing approaches, verification evidence and known limitations.
 
-## Featured Projects
+<h3>
+  Featured Projects
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+</h3>
 
-### 01. [ReqGuard Quality Platform](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/tree/978d30ba57a4f37f44b8fb322b9907f44cee0b45)
+#### 01. [ReqGuard Quality Platform](https://github.com/Yeromenko-Kateryna/reqguard-quality-platform/tree/978d30ba57a4f37f44b8fb322b9907f44cee0b45)
 
 *System Integration Testing & AI Quality*
 
@@ -29,7 +37,7 @@ These projects are developed with substantial AI assistance as part of my practi
 
 *Evidence access (15 December 2026): Historical run-summary pages were unavailable in authenticated browser checks; REST run/job records remained available. No artifacts were listed, and full log availability was not established.*
 
-### 02. [Quality Engineering Lab](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/tree/55f446654733ed0948fb81659cd8bbbdbb829e3d)
+#### 02. [Quality Engineering Lab](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/tree/55f446654733ed0948fb81659cd8bbbdbb829e3d)
 
 *Non-functional Testing & Quality Gates*
 
@@ -44,7 +52,7 @@ These projects are developed with substantial AI assistance as part of my practi
 
 *Evidence access (15 December 2026): Run-summary pages were unavailable in authenticated browser checks; direct job pages and REST metadata remained accessible during those checks. Artifacts were already unavailable before Actions disablement; full log availability remains unverified.*
 
-### 03. [REST API Playwright Testing](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/tree/6824f1a66d29db720d9a3fb42cc5be9c594da0ec)
+#### 03. [REST API Playwright Testing](https://github.com/Yeromenko-Kateryna/rest-api-playwright-testing/tree/6824f1a66d29db720d9a3fb42cc5be9c594da0ec)
 
 *API Test Automation & Reliability*
 
@@ -58,7 +66,11 @@ These projects are developed with substantial AI assistance as part of my practi
 
 > **Portfolio scope:** The featured projects are for code-and-evidence walkthroughs, not live demonstrations or execution invitations. Historical CI results are revision-specific; no fresh execution at the showcase revisions is claimed. Synthetic verification does not establish live API safety or live AI model quality.
 
-## Technical Toolkit
+<h3>
+  Technical Toolkit
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+</h3>
 
 *Project-based knowledge*
 
@@ -76,7 +88,11 @@ These projects are developed with substantial AI assistance as part of my practi
 
 **AI Quality:** Offline deterministic evaluation, synthetic datasets, fake-provider testing
 
-## Education
+<h3>
+  Education
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+</h3>
 
 **Bachelor's degree in Computer Science** · 2020–2024
 
@@ -84,6 +100,10 @@ V. N. Karazin National University, Kharkiv, Ukraine
 
 **ZAB Statement of Comparability:** Comparable to a German higher education degree at bachelor's level.
 
-## Career Focus
+<h3>
+  Career Focus
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+</h3>
 
 Open to **Junior QA Automation Engineer** and **Junior SDET** opportunities in Germany, the wider DACH region and remote roles within the EU.
